@@ -1,8 +1,8 @@
 Package: slippymath
 Title: Slippy Map Tile Tools
-Version: 0.3.1
+Version: 0.3.2
 Authors@R: c(
-    person("Miles", "McBain", email = "miles.mcbain@gmail.com", role = c("aut", "cre"), 
+    person("Miles", "McBain", email = "miles.mcbain@gmail.com", role = c("aut", "cre"),
     comment = c(ORCID = "0000-0003-2865-2548")),
     person("Michael","Sumner", email = "mdsumner@gmail.com", role = c("aut")))
 Description: Provides functions for performing common tasks when working with
@@ -16,14 +16,14 @@ URL: https://www.github.com/milesmcbain/slippymath
 BugReports: https://www.github.com/milesmcbain/slippymath/issues
 Encoding: UTF-8
 LazyData: true
-Imports: 
+Imports:
     raster,
     purrr,
     stats,
     png
-Suggests: 
+Suggests:
     testthat,
     knitr,
     rmarkdown
-RoxygenNote: 6.1.1
 VignetteBuilder: knitr
+Config/roxygen2/version: 8.1.1
